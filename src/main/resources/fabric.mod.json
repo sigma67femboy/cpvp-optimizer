@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "anchorcrystaloptimizer",
+	"version": "${version}",
+	"name": "Anchor & Crystal Optimizer",
+	"description": "Adjustable right-click (easy place) speed for respawn anchors and end crystals. Client-side only.",
+	"authors": [
+		"You"
+	],
+	"license": "MIT",
+	"icon": "assets/anchorcrystaloptimizer/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.anchoroptimizer.AnchorOptimizerClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "anchorcrystaloptimizer.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
